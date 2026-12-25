@@ -1,0 +1,17 @@
+# Build outputs
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.pdb
+
+# Personal save backups (NEVER commit!)
+SaveBackup*/
+*Backup*/
+*.dat
+*.bak*
+
+# Local staged payload binaries (bundled inside releases/*.zip instead)
+/Release_OneClick/payload/
+/SilksongFishingJournal_v*_OneClick.zip
